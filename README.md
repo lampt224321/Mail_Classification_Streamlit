@@ -2,6 +2,9 @@
 
 Một hệ thống phân loại email spam/ham sử dụng embedding vectors và FAISS để tìm kiếm tương tự, được triển khai với giao diện Streamlit.
 
+App: https://lampt224321-mail-classification-streamlit-streamlit-app-vgs16d.streamlit.app/
+
+
 ## 🌟 Tính năng chính
 
 - **Phân loại real-time**: Phân loại email spam/ham ngay lập tức
