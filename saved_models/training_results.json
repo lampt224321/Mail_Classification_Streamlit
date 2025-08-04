@@ -1,0 +1,23 @@
+{
+  "timestamp": "2025-08-04T20:39:05.738627",
+  "model_name": "intfloat/multilingual-e5-base",
+  "dataset_path": "data/2cls_spam_text_cls.csv",
+  "total_samples": 5572,
+  "train_samples": 4457,
+  "test_samples": 1115,
+  "embedding_dim": 768,
+  "accuracy_results": {
+    "1": 0.9901345291479821,
+    "3": 0.9919282511210762,
+    "5": 0.9910313901345291
+  },
+  "best_k": 3,
+  "best_accuracy": 0.9919282511210762,
+  "config": {
+    "model_name": "intfloat/multilingual-e5-base",
+    "batch_size": 32,
+    "max_length": 512,
+    "test_size": 0.2,
+    "random_seed": 42
+  }
+}

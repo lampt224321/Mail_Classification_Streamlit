@@ -1,0 +1,68 @@
+# 👉 Python-related
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+*.log
+
+# 👉 Virtual environment
+venv/
+ENV/
+env/
+.venv/
+
+# 👉 Jupyter / Colab
+.ipynb_checkpoints/
+*.ipynb
+
+# 👉 IDE / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*.bak
+
+# 👉 OS-specific
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 👉 Model artifacts & generated files
+# saved_models/
+# outputs/
+# *.pt
+# *.h5
+# *.ckpt
+# *.idx
+# *.pkl
+# *.joblib
+# *.json
+
+# 👉 Environment files (optional)
+.env
+.env.*
+
+# 👉 Streamlit cache
+.streamlit/
+
+# 👉 Temporary data
+*.csv
+*.tsv
+*.xlsx
+*.parquet
+*.zip
+*.tar
+*.gz
+
+# 👉 Notebook export
+*.pdf
+*.html
+
+# 👉 Debug / temp files
+*.tmp
+*.temp
